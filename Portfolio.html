@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Dev<span>Portfolio</span></div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle theme">☀️</button>
+    </nav>
+  </header>
+
+  <section id="about" class="hero">
+    <div class="hero-content">
+      <p class="tagline">Computer Science & Software Developer</p>
+      <h1>Hi, I'm <span>Your Name</span></h1>
+      <p class="bio">
+        I build desktop applications, responsive web interfaces, and digital logic systems—turning complex algorithms and hardware concepts into clean software.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Web Development</h3>
+        <p>HTML5, CSS3 (Flexbox & Grid), JavaScript (ES6+), PHP</p>
+      </div>
+      <div class="skill-card">
+        <h3>Software & Desktop</h3>
+        <p>C#, C++, Windows Forms, OOP, Git & GitHub</p>
+      </div>
+      <div class="skill-card">
+        <h3>CS & Hardware</h3>
+        <p>Data Structures, Algorithms, Linear Algebra, Digital Logic Circuits</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Featured Projects</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+      <button class="filter-btn" data-filter="desktop">Desktop (C#)</button>
+      <button class="filter-btn" data-filter="hardware">Hardware</button>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card" data-category="desktop">
+        <h3>Linear Algebra Matrix Solver</h3>
+        <p>C# Windows Forms app performing Gaussian & Gauss-Jordan elimination with PDF/OCR matrix import.</p>
+        <span class="tech-tag">C# • WinForms • OCR</span>
+      </article>
+
+      <article class="project-card" data-category="desktop">
+        <h3>Duplicate File Finder</h3>
+        <p>Desktop utility detecting exact and fuzzy duplicate files using chunked SHA-256 hashing.</p>
+        <span class="tech-tag">C# • SHA-256 • .NET</span>
+      </article>
+
+      <article class="project-card" data-category="hardware">
+        <h3>Mod-10 BCD Ripple Counter</h3>
+        <p>Breadboard sequential circuit built with 555 timers, JK flip-flops, logic gates, and a 7-segment display.</p>
+        <span class="tech-tag">Digital Logic • 74LS ICs</span>
+      </article>
+
+      <article class="project-card" data-category="web">
+        <h3>Responsive Portfolio & Contact System</h3>
+        <p>Full-stack personal portfolio with dynamic project filtering, dark/light themes, and PHP backend.</p>
+        <span class="tech-tag">HTML • CSS • JS • PHP</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form id="contact-form" action="contact.php" method="POST" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+      <p id="form-status" class="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Your Name. Built with HTML, CSS, JS & PHP.</p>
+  </footer>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
